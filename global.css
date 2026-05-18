@@ -179,11 +179,10 @@
   --breakpoint-xl: 80rem; /* 1280px */
   --breakpoint-2xl: 96rem; /* 1536px */
 
-  /* Z-Index: --z-* creates z-* */
-  --z-base: var(--zIndices-base);
-  --z-nav: var(--zIndices-nav);
-  --z-overlay: var(--zIndices-overlay);
-  --z-popover: var(--zIndices-popover);
-  --z-modal: var(--zIndices-modal);
-  --z-toast: var(--zIndices-toast);
+  --z-index-base: var(--zIndices-base);       /* Base content layer (lowest) */
+  --z-index-nav: var(--zIndices-nav);         /* Navigation elements like sidebar/header */
+  --z-index-overlay: var(--zIndices-overlay); /* Backdrop overlays above nav */
+  --z-index-popover: var(--zIndices-popover); /* Tooltips, dropdowns above overlays */
+  --z-index-modal: var(--zIndices-modal);     /* Modals/dialogs above popovers */
+  --z-index-toast: var(--zIndices-toast);     /* Toast notifications (highest) */
 }
